@@ -11,4 +11,3 @@ screen.
  - Make sure to copy the token like `ghp_UyAV....` and to paste it to your
 memo.
 This line is added in Lesson 2.
-This line is added in feature branch.
